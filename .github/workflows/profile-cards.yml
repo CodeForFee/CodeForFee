@@ -18,6 +18,6 @@ jobs:
 
       - uses: vn7n24fzkq/github-profile-summary-cards@release/v4
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+             GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}z
         with:
           USERNAME: ${{ github.repository_owner }}
