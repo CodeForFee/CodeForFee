@@ -14,14 +14,15 @@
   <img src="https://streak-stats.demolab.com/?user=CodeForFee&theme=tokyonight&hide_border=true&ring=2bbc8a&fire=2bbc8a&currStreakLabel=2bbc8a&sideNums=2bbc8a&sideLabels=ffffff&dates=ffffff&background=1a1b27" alt="GitHub Streak" />
 </p>
 
-<!-- Stats + Top Languages -->
+<!-- Stats & Languages (tự tạo bằng GitHub Actions) -->
 <p align="center">
-  <a href="https://github.com/CodeForFee">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=CodeForFee&show_icons=true&theme=tokyonight&hide_border=true&title_color=2bbc8a&icon_color=2bbc8a&text_color=ffffff&bg_color=1a1b27&cache_seconds=14400" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/CodeForFee?tab=repositories">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeForFee&layout=compact&theme=tokyonight&hide_border=true&title_color=2bbc8a&text_color=ffffff&bg_color=1a1b27&langs_count=8&cache_seconds=14400" alt="Top Languages" />
-  </a>
+  <img height="180" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img height="180" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per Language" />
+  <img height="180" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive Time" />
 </p>
 
 <!-- Snake -->
