@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Generate Snake and 3D Calendar
 
 on:
   schedule:
@@ -20,6 +20,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - run: sudo cp profile-3d-contrib/profile-night-rainbow.svg profile-3d-contrib/profile-season-animate.svg dist/
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
