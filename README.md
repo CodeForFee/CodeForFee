@@ -35,10 +35,6 @@
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/91324919/230763869-9964cb26-10a9-4a23-9b70-b60d8710f443.gif" width="250" alt="Coding Animation" />
-</p>
-
-<p align="center">
   💭 <b>Developer Quote of the Day</b><br />
   <i>“Programming isn't about what you know; it's about what you can figure out.” – Chris Pine</i>
 </p>
