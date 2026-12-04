@@ -1,4 +1,4 @@
-name: Generate Activity Art
+name: Generate Snake
 
 on:
   schedule:
@@ -14,18 +14,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - run: python3 scripts/stats.py --check && python3 scripts/stats.py "$GITHUB_REPOSITORY_OWNER" dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#c9540f&color_dots=#e0e9e3,#b5d0c3,#79ab98,#3f7a68,#14433a
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#f58a3c&color_dots=#14211d,#1f4a3f,#37705f,#5d9483,#cde5d8
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
