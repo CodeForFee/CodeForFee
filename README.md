@@ -1,8 +1,12 @@
-<h1 align="center">Hi 👋, I'm CodeForFee</h1>
-<h3 align="center">💻 Fullstack Web Developer | MERN • Next.js • NestJS 🚀</h3>
+<h1 align="center">
+  Hi <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" width="32" height="32" align="absmiddle" alt="Wave" />, I'm CodeForFee
+</h1>
+<h3 align="center">
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" width="22" height="22" align="absmiddle" alt="Laptop" /> Fullstack Web Developer | MERN • Next.js • NestJS <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="22" height="22" align="absmiddle" alt="Rocket" />
+</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,nest,mongodb,mysql,html,css,git,github,vscode,bun" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,svelte,nodejs,express,nest,kotlin,rust,python,tauri,mongodb,mysql,html,css,git,github,vscode,bun&perline=10" alt="Tech Stack" />
 </p>
 
 <p align="center">
